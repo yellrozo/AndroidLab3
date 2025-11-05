@@ -1,0 +1,14 @@
+<resources>
+    <string name="app_name">praktik3</string>
+    <string name="text_name">Имя:</string>
+    <string name="text_projects">Проекты:</string>
+    <string name="text_achievements">Достижения:</string>
+    <string name="text_names">Имя:</string>
+    <string name="text_age">Возраст:</string>
+    <string name="text_speciality">Специализация:</string>
+    <string name="text_photo">Фото</string>
+    <string name="text_photod">Фото:</string>
+    <string name="text_info1">Имя: Артём</string>
+    <string name="text_info2">Возраст: 17</string>
+    <string name="text_info3">Специализация: Веб - разработчик</string>
+</resources>
